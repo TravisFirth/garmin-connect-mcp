@@ -75,6 +75,7 @@ SWEEP_INTERVAL    = 60                # seconds between sweeps of expired in-mem
 DEFAULT_ALLOWED_REDIRECT_URIS = (
     "https://claude.ai/api/mcp/auth_callback",
     "https://claude.com/api/mcp/auth_callback",
+    "https://tf-mcp-aggregator.onrender.com/upstream-auth/callback",
 )
 _LOOPBACK_HOSTS = frozenset({"127.0.0.1", "::1", "localhost"})
 
